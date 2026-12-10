@@ -96,7 +96,5 @@ HERREN & KINDER
 
 © 2026 RENASS FRISEUR – Alle Rechte vorbehalten.
 
- GitHub | Impressum | Datenschutz
-
 </div>
 
