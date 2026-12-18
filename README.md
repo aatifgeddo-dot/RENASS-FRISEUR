@@ -96,7 +96,9 @@ HERREN & KINDER
 ## Techische Hinweis (Entwicklung)
 
  **Hauptdatei:index.html
+ 
 </footer> 
+
 
 </p>
 © 2026 RENASS FRISEUR – Alle Rechte vorbehalten.
