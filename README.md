@@ -96,6 +96,7 @@ HERREN & KINDER
 ✂️ Qualität • Stil • Professionalität
 
 ## Techische Hinweis (Entwicklung)
+
 * Hauptdatei:index.html
 </footer>  
 </p>
@@ -105,6 +106,7 @@ HERREN & KINDER
 </p>
 </footer>
 * **Status & Technologien:** Aktuell in Entwicklung (HTML5/CSS3) - Fofus Responsives Webdesign für mobile Endgeäte
+
 * **Hinweis zur Nuntzung:** Dieses Repository dientausschlißlichals Lern- und Entwicklungsprojekt; alle Inhalte sind vorläufig.
 
 </div>
