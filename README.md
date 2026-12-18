@@ -82,6 +82,8 @@ Die Website wird über GitHub Pages veröffentlicht.
 GitHub Repository:
 
 https://github.com/aatifgeddo-dot/RENASS-FRISEUR
+## Lizenz (License)
+Diese Projekt steht unter der **GPL-2.0 License** Liznez [License](License)
 
 👨‍💻 Projektverwaltung 
 Dieses Projekt wird von RENASS FRISEUR entwickelt und verwaltet.
