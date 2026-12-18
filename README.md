@@ -88,7 +88,8 @@ Diese Projekt steht unter der **GPL-2.0 License** Liznez [License](License)
 👨‍💻 Projektverwaltung 
 Dieses Projekt wird von RENASS FRISEUR entwickelt und verwaltet.
 ---
-<div align="center">RENASS FRISEUR Herrn & Kinder 
+<div align="center">RENASS FRISEUR Herrn & Kinder
+  
 ✂️ Qualität • Stil • Professionalität
 
 <p>
