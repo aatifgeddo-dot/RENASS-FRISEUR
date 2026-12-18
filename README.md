@@ -105,6 +105,7 @@ HERREN & KINDER
 <a href="datenschutz.html">Datenschutzerklärung</a>
 </p>
 </footer>
+
 * **Status & Technologien:** Aktuell in Entwicklung (HTML5/CSS3) - Fofus Responsives Webdesign für mobile Endgeäte
 
 * **Hinweis zur Nuntzung:** Dieses Repository dientausschlißlichals Lern- und Entwicklungsprojekt; alle Inhalte sind vorläufig.
