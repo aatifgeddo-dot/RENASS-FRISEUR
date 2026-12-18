@@ -87,14 +87,17 @@ https://github.com/aatifgeddo-dot/RENASS-FRISEUR
 
 Dieses Projekt wird von RENASS FRISEUR entwickelt und verwaltet.
 ---
-<div align="center">RENASS FRISEUR
+<div align="center">RENASS FRISEUR 
+  
 HERREN & KINDER
+  
 ✂️ Qualität • Stil • Professionalität
 
 ## Techische Hinweis (Entwicklung)
 
 * Hauptdatei:index.html
-</footer>  
+</footer> 
+
 </p>
 © 2026 RENASS FRISEUR – Alle Rechte vorbehalten.
 <a href="impressum.html">Impressum</a>
@@ -102,9 +105,9 @@ HERREN & KINDER
 </p>
 </footer>
 
-* **Status & Technologien:** Aktuell in Entwicklung (HTML5/CSS3) - Fofus Responsives Webdesign für mobile Endgeäte
+ **Status & Technologien:** Aktuell in Entwicklung (HTML5/CSS3) - Fofus Responsives Webdesign für mobile Endgeäte
 
-* **Hinweis zur Nuntzung:** Dieses Repository dientausschlißlichals Lern- und Entwicklungsprojekt; alle Inhalte sind vorläufig.
+ **Hinweis zur Nuntzung:** Dieses Repository dientausschlißlichals Lern- und Entwicklungsprojekt; alle Inhalte sind vorläufig.
 
 </div>
 
