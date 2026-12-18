@@ -84,11 +84,9 @@ GitHub Repository:
 https://github.com/aatifgeddo-dot/RENASS-FRISEUR
 
 👨‍💻 Projektverwaltung 
-
 Dieses Projekt wird von RENASS FRISEUR entwickelt und verwaltet.
 ---
-<div align="center">RENASS FRISEUR Herrn & Kinder
-  
+<div align="center">RENASS FRISEUR Herrn & Kinder 
 ✂️ Qualität • Stil • Professionalität
 
 <p>
