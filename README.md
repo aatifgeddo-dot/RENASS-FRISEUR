@@ -73,7 +73,7 @@ RENASS-FRISEUR/
 ├── README.md
 ├── LICENSE
 │
-└── 1000051142.png
+└── friseur_foto.png
 
 🌐 Live-Website
 
