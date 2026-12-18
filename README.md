@@ -1,3 +1,4 @@
+<img width="1774" height="887" alt="friseur_foto" src="https://github.com/user-attachments/assets/a63b42d6-c421-4461-9de2-3ef296370227" />
 
 
 
