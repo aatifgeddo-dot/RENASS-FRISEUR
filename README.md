@@ -85,7 +85,8 @@ https://github.com/aatifgeddo-dot/RENASS-FRISEUR
 ## Lizenz (License)
 Diese Projekt steht unter der **GPL-2.0 License** Liznez [License](License)
 
-👨‍💻 Projektverwaltung 
+👨‍💻 Projektverwaltung
+
 Dieses Projekt wird von RENASS FRISEUR entwickelt und verwaltet.
 ---
 <div align="center">RENASS FRISEUR Herrn & Kinder
