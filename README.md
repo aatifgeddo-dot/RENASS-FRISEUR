@@ -1,5 +1,5 @@
 
-<div align="center"><img src="1000051142.png" alt="RENASS FRISEUR Logo" width="100%">✂️ RENASS FRISEUR
+
 
 HERREN & KINDER
 
