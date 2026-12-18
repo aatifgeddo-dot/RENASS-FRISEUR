@@ -95,7 +95,7 @@ HERREN & KINDER
 
 ## Techische Hinweis (Entwicklung)
 
-* Hauptdatei:index.html
+ **Hauptdatei:index.html
 </footer> 
 
 </p>
